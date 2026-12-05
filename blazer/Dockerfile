@@ -1,4 +1,4 @@
-FROM ruby:3.3-alpine3.24@sha256:24ea89e8103548bc02b53ae5212313afaccc79d11c5f93982bd4de298ec0934d
+FROM ruby:3.3-alpine3.24@sha256:218e5df19efda62fdee39a6f9b016d277a5f0c6e3e89345047ac83c88b97b203
 
 LABEL Author="Andrew Kane <andrew@ankane.org>"
 
