@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:15-bookworm@sha256:daeac543477e189e334f159133f4be6dae739b005cec2dfb9d482509fed05465
+    image: postgres:15-bookworm@sha256:d779f60c7ab018259d986f11f14f5ab741e76f94d2d8781019d1b946bb4bd4f7
     restart: unless-stopped
     volumes:
       - pgdata:/var/lib/postgresql/data
